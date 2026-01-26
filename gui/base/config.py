@@ -6,7 +6,7 @@ class WidgetConfig:
 
     title: str = "RA 3218"
     width: int = 800
-    height: int = 300
+    height: int = 680
     font: str = "Arial"
     text_size: int = 10
 
